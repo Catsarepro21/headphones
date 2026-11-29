@@ -4,7 +4,7 @@ I wanted to make my own over-ear headphones and learn how to fit the audio elect
 
 The cups are closed-back and use 40 mm Dayton drivers, an adjustable OKCSC headband, and Brainwavz memory-foam pads. There are 16 LEDs in each cup. The design uses Bluetooth for phone audio, a USB dongle for PC audio and the boom mic, and USB-C for charging and wired SignalRGB. The first physical build still needs testing.
 
-![Early Onshape view with the boom mic down](CAD/headset-preview.jpg)
+![Headset assembly reference with boom mic down](CAD/headset-assembly-reference.jpg)
 
 ## PCB and schematic
 
@@ -15,11 +15,21 @@ The cups are closed-back and use 40 mm Dayton drivers, an adjustable OKCSC headb
 ## Files
 
 - [BOM](BOM.md) and [CSV](BOM.csv)
-- [Onshape assembly](https://cad.onshape.com/documents/7dd0dda11718de6338e637f2/w/5f67542aa0c734a01c21f813/e/294b57f9c610073ea687bedc) and [STEP files](CAD/)
+- [Onshape assembly](https://cad.onshape.com/documents/7dd0dda11718de6338e637f2/w/5f67542aa0c734a01c21f813/e/294b57f9c610073ea687bedc) and [dongle case](https://cad.onshape.com/documents/7dd0dda11718de6338e637f2/w/5f67542aa0c734a01c21f813/e/0af000e23aaef0adb70b1cc5)
+- [Headset reference STEP](CAD/Headset%20assembly%20-%20reference.step), [individual headset STEP files](CAD/Headset%20part%20STEP%20files.zip), and [board STEP files](CAD/)
 - [KiCad projects and fabrication files](PCB/fabrication/)
 - [Wiring](https://github.com/Catsarepro21/headphones/blob/79efcd8d71c05d15650749ef6cd352ed8c2b8722/PCB/Harness%20wiring.md) and [RGB power](https://github.com/Catsarepro21/headphones/blob/79efcd8d71c05d15650749ef6cd352ed8c2b8722/PCB/LED%20rail%20protection.md)
 - [Headset firmware](code/headset/) and [dongle firmware](code/dongle/)
 - [SignalRGB plugin](code/signalrgb/Headphones.js)
+
+The assembly image and STEP show the earlier pad and battery layout. The [revised baffles](CAD/Comfort%20baffles.step) are separate. Fit the Brainwavz pads and Adafruit 2011 pack before printing the final enclosure.
+
+## How to use it
+
+- **Phone:** Turn on the headset, slide the mode switch to Bluetooth, then press Pair and pick the headset in your Bluetooth settings.
+- **PC:** Plug in the USB dongle and switch the headset to dongle mode. Press Pair if it doesn't connect. Select Headphones Dongle for sound and mic input.
+- **Mic and controls:** Flip the boom down to talk and back up to mute. The cup buttons handle play/pause and volume.
+- **Charging and RGB:** Plug the headset into USB-C to charge. Use a data cable and the included SignalRGB plugin for wired lighting.
 
 ## How to build it
 
@@ -32,7 +42,7 @@ The cups are closed-back and use 40 mm Dayton drivers, an adjustable OKCSC headb
 
 ## BOM
 
-One build comes to about **$309.35**, including $25 for printing and its shipping and $3 for the selector seal. If you need calipers, add $11.99 for a **$321.34** total. Other shipping, tax, and extra bench tools are separate. [Caliper](https://www.harborfreight.com/painting/measuring-marking/calipers-micrometer/6-in-composite-digital-caliper-63586.html) [Pricing sheet](https://docs.google.com/spreadsheets/d/1EZlvAER-2UgOb8yQGnecRwhJc7PUS93z2gQPCFvvkVY/edit)
+One build is **$334.29** with printing and the published shipping rates below. If you need calipers, add $11.99 for **$346.28**. Other shipping, tax, and extra bench tools are separate. [Caliper](https://www.harborfreight.com/painting/measuring-marking/calipers-micrometer/6-in-composite-digital-caliper-63586.html) [Pricing sheet](https://docs.google.com/spreadsheets/d/1EZlvAER-2UgOb8yQGnecRwhJc7PUS93z2gQPCFvvkVY/edit)
 
 | Item | Quantity | Description | Link | Unit price (USD) | Total price (USD) | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -111,3 +121,7 @@ One build comes to about **$309.35**, including $25 for printing and its shippin
 | Custom PCB fabrication | 1 | One lot of six PCB designs, five bare copies each | [Order](<https://cart.jlcpcb.com/quote>) | $38.70 | $38.70 | Estimate before shipping. Seven boards go into the build. |
 | Chip Quik NC191SNL15 solder paste | 1 | No-clean SAC305 solder paste, 15 g syringe | [Buy](<https://www.chipquik.com/store/product_info.php?products_id=473017>) | $12.95 | $12.95 | For hot-air reflow. |
 | PCB solder stencils | 1 | Three patterns for main top, main bottom, and RGB rings | [Order](<https://cart.jlcpcb.com/quote?orderType=1&stencil=true>) | $9.00 | $9.00 | Estimated at $3 per stencil. |
+| Parts Express economy shipping | 1 | One shipment | [Rate](https://www.parts-express.com/shipping) | $9.95 | $9.95 | Published contiguous-U.S. rate for the driver order. |
+| DigiKey ground shipping | 1 | One shipment | [Rate](https://www.digikey.com/en/help-support/delivery-information/delivery-time-and-cost) | $8.49 | $8.49 | Published UPS/FedEx Ground rate. Confirm at checkout with the battery. |
+| Brainwavz standard shipping | 1 | One shipment | [Rate](https://www.brainwavzaudio.com/pages/shipping-information) | $6.50 | $6.50 | Published U.S. rate for the pad order under $35. |
+| **Estimated total** |  |  |  |  | **$334.29** | Includes listed shipping. Other shipping, tax and optional tools are separate. |

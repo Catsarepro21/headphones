@@ -75,3 +75,7 @@
 | Custom PCB fabrication | 1 | One lot of six PCB designs, five bare copies each | [Order](<https://cart.jlcpcb.com/quote>) | $38.70 | $38.70 | Estimate before shipping. Seven boards go into the build. |
 | Chip Quik NC191SNL15 solder paste | 1 | No-clean SAC305 solder paste, 15 g syringe | [Buy](<https://www.chipquik.com/store/product_info.php?products_id=473017>) | $12.95 | $12.95 | For hot-air reflow. |
 | PCB solder stencils | 1 | Three patterns for main top, main bottom, and RGB rings | [Order](<https://cart.jlcpcb.com/quote?orderType=1&stencil=true>) | $9.00 | $9.00 | Estimated at $3 per stencil. |
+| Parts Express economy shipping | 1 | One shipment | [Rate](https://www.parts-express.com/shipping) | $9.95 | $9.95 | Published contiguous-U.S. rate for the driver order. |
+| DigiKey ground shipping | 1 | One shipment | [Rate](https://www.digikey.com/en/help-support/delivery-information/delivery-time-and-cost) | $8.49 | $8.49 | Published UPS/FedEx Ground rate. Confirm at checkout with the battery. |
+| Brainwavz standard shipping | 1 | One shipment | [Rate](https://www.brainwavzaudio.com/pages/shipping-information) | $6.50 | $6.50 | Published U.S. rate for the pad order under $35. |
+| **Estimated total** |  |  |  |  | **$334.29** | Includes listed shipping. Other shipping, tax and optional tools are separate. |
